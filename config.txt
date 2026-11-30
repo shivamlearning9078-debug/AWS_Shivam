@@ -1,0 +1,4 @@
+Host aws-shivam
+    HostName ec2-16-178-195-141.ap-southeast-2.compute.amazonaws.com
+    User ubuntu
+    IdentityFile D:/AWS_Shivam/AWS-Shivam-Key.pem
